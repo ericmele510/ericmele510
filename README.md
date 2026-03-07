@@ -8,4 +8,4 @@ Passionate about **AI 🤖, algorithms 🧩, and software development 💻**.
 - [LinkedIn](https://linkedin.com/in/yourusername)  
 
 ## 🔎 Explore My Work
-Check out my **pinned projects** below! 🚀
+Check out my **projects** below! 🚀
